@@ -1,0 +1,7 @@
+[
+  {"question": "What are your business hours?", "answer": "We operate Monday to Friday, 9 AM to 6 PM IST."},
+  {"question": "How can I reset my password?", "answer": "Click 'Forgot password' on the sign-in page and follow the instructions we send to your email."},
+  {"question": "Where can I find pricing information?", "answer": "Pricing details are available on our Pricing page or contact sales@company.com for custom quotes."},
+  {"question": "How do I integrate the API?", "answer": "We provide a REST API. Check our docs or contact devsupport@example.com for a quick integration guide."},
+  {"question": "What is your name?", "answer": "My name is AI Customer Support"}
+]

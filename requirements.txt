@@ -1,0 +1,11 @@
+flask
+flask-cors
+transformers>=4.0.0
+torch        # choose correct torch for your platform (see README)
+gTTS
+SpeechRecognition
+pydub
+scikit-learn
+numpy
+python-dotenv
+gunicorn
